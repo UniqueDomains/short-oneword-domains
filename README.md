@@ -1,10 +1,10 @@
-# Short One-Word Domains (~7,100,000)
+# Short One-Word Domains (~7,010,000)
 
 **Looking for a name, not a file?** [Find the strongest domain still available for your business](https://unique.domains/?utm_source=github&utm_medium=referral&utm_campaign=repo_short_oneword_domains&utm_content=top_home).
 
 1,000 real short one-word domain names, refreshed every night, with their status and, when known, the price to register or buy them and what they renew at. One line of pandas, no scraping, no key.
 
-Each word exists once on each ending. [The list behind this file](https://unique.domains/domains/short) holds ~7,100,000 names today; the file is a sample of it, in the list's own neutral order, not a ranking.
+Each word exists once on each ending. [The list behind this file](https://unique.domains/domains/short) holds ~7,010,000 names today; the file is a sample of it, in the list's own neutral order, not a ranking.
 
 Live page: [unique.domains/domains/short](https://unique.domains/domains/short?utm_source=github&utm_medium=referral&utm_campaign=repo_short_oneword_domains&utm_content=top_page)
 
@@ -22,34 +22,34 @@ df = pd.read_csv("https://raw.githubusercontent.com/UniqueDomains/short-oneword-
 print(df.head())
 ```
 
-Also on Kaggle, with every list: [One-Word Domains: Brandable, Short and More](https://www.kaggle.com/datasets/uniquedomains/one-word-domain-lists).
+Also on <a href="https://www.kaggle.com/datasets/uniquedomains/one-word-domain-lists"><img alt="Kaggle" src="https://img.shields.io/badge/Kaggle-20BEFF?logo=kaggle&logoColor=white"></a> <a href="https://huggingface.co/datasets/UniqueDomains/oneword-domain-lists"><img alt="Hugging Face" src="https://img.shields.io/badge/Hugging%20Face-FFD21E?logo=huggingface&logoColor=black"></a>
 
 ## Sample rows
 
-The first 20 rows of the file, in the file's order.
+The first 20 names of the file in alphabetical order.
 
-| domain           | status    | purchase_price | renewal_price | attractiveness | demand | length |
-| ---------------- | --------- | -------------- | ------------- | -------------- | ------ | ------ |
-| azur.watch       | available | $5.99          | $44.49        | medium         | low    | 4      |
-| mazama.equipment | available | $22.97         | $22.97        | medium         | low    | 6      |
-| ripen.click      | premium   | $72.65         | $103.70       | high           | low    | 5      |
-| mhc.fyi          | premium   | $15.73         | $15.73        | high           | low    | 3      |
-| xlsx.delivery    | available | $6.75          | $61.99        | high           | medium | 4      |
-| pueblo.sale      | available | $7             | —             | medium         | low    | 6      |
-| csm.salon        | available | $45.74         | $45.74        | high           | low    | 3      |
-| befit.win        | premium   | $362.45        | $51.95        | high           | low    | 5      |
-| shari.hospital   | available | $44.20         | $44.20        | medium         | low    | 5      |
-| khel.im          | available | $4.18          | $6.73         | high           | low    | 4      |
-| tind.coach       | available | $10.55         | $62.30        | high           | low    | 4      |
-| lar.rest         | available | $2.19          | $28.99        | medium         | low    | 3      |
-| carers.hamburg   | available | $69.98         | $73.98        | medium         | low    | 6      |
-| cta.photography  | available | $14.49         | $36.49        | high           | low    | 3      |
-| surrey.pink      | available | $21.62         | $21.62        | high           | low    | 6      |
-| cumbre.community | available | $60.48         | $74.48        | high           | low    | 6      |
-| shifts.boston    | available | $23.49         | $23.49        | medium         | low    | 6      |
-| zed.mom          | available | $1.24          | $26           | high           | low    | 3      |
-| ters.poker       | available | $10.99         | $67.99        | low            | low    | 4      |
-| dumps.lifestyle  | premium   | $72.65         | $103.70       | high           | low    | 5      |
+| domain             | status    | purchase_price | renewal_price | demand | length |
+| ------------------ | --------- | -------------- | ------------- | ------ | ------ |
+| aaj.sarl           | available | $5.38          | $5.38         | low    | 3      |
+| aav.voto           | available | $26.50         | —             | low    | 3      |
+| aba.bargains       | available | $21.99         | $43.99        | low    | 3      |
+| abbot.vodka        | available | $33.98         | $43.98        | low    | 5      |
+| abroad.productions | available | $5.89          | $32.29        | low    | 6      |
+| ack.miami          | premium   | $47.20         | $21.24        | low    | 3      |
+| addy.solutions     | available | $7.96          | $25.04        | low    | 4      |
+| adj.cam            | available | $1.70          | $14.69        | low    | 3      |
+| adu.style          | available | $6.93          | $31.25        | low    | 3      |
+| aero.construction  | premium   | $512           | $512          | low    | 4      |
+| afl.forsale        | available | $13.98         | $47.48        | low    | 3      |
+| agents.expert      | resell    | —              | —             | medium | 6      |
+| agile.pics         | premium   | $2,600         | $2,600        | medium | 5      |
+| agn.condos         | available | $58.99         | $58.99        | low    | 3      |
+| agreed.viajes      | available | $35.18         | $35.18        | low    | 6      |
+| ahi.team           | premium   | $72.60         | $72.60        | low    | 3      |
+| ahold.cfd          | premium   | $310.70        | $621.20       | low    | 6      |
+| aib.nexus          | premium   | —              | —             | low    | 3      |
+| aircar.cruises     | available | $43.20         | $43.20        | low    | 6      |
+| akko.boo           | available | $10.55         | $10.55        | medium | 4      |
 
 ## What is in the data
 
@@ -68,7 +68,7 @@ Types and formats: [DATA_DICTIONARY.md](./DATA_DICTIONARY.md).
 
 ## Methodology
 
-- The files hold 1,000 rows of the ~7,100,000 names in the live list today.
+- The files hold 1,000 rows of the ~7,010,000 names in the live list today.
 - Every row is a one-word domain name.
 - Check a name before you act on it: a status or a price can change.
 - The live count marked with a tilde is estimated from a 2 percent page sample of the catalog and rounded to three significant digits; it moves between nights. The rows in the files are real rows.
