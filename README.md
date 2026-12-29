@@ -1,10 +1,10 @@
-# Short One-Word Domains (~8,130,000)
+# Short One-Word Domains (~8,100,000)
 
 **Looking for a name, not a file?** [Find the strongest domain still available for your business](https://unique.domains/?utm_source=github&utm_medium=referral&utm_campaign=repo_short_oneword_domains&utm_content=top_home).
 
 1,000 real short one-word domain names, refreshed every night, with their status and, when known, the price to register or buy them and what they renew at. One line of pandas, no scraping, no key.
 
-Each word exists once on each ending. [The list behind this file](https://unique.domains/domains/short) holds ~8,130,000 names; the file is a sample of it, in the list's own neutral order, not a ranking.
+Each word exists once on each ending. [The list behind this file](https://unique.domains/domains/short) holds ~8,100,000 names; the file is a sample of it, in the list's own neutral order, not a ranking.
 
 Live page: [unique.domains/domains/short](https://unique.domains/domains/short?utm_source=github&utm_medium=referral&utm_campaign=repo_short_oneword_domains&utm_content=top_page)
 
@@ -33,6 +33,7 @@ The first 20 names of the file in alphabetical order.
 | aaj.sarl           | available | $5.38          | $5.38         | low    | 3      |
 | aav.voto           | available | $26.50         | —             | low    | 3      |
 | aba.bargains       | available | $23.20         | $23.20        | medium | 3      |
+| abaa.ltd           | available | $8.99          | $42.99        | medium | 4      |
 | abbot.vodka        | available | $33.98         | $43.98        | low    | 5      |
 | abroad.productions | available | $6.48          | $54.48        | medium | 6      |
 | accuse.info        | available | $5             | $29.49        | low    | 6      |
@@ -49,7 +50,6 @@ The first 20 names of the file in alphabetical order.
 | ahi.team           | premium   | $72.60         | $72.60        | low    | 3      |
 | ahold.cfd          | premium   | $195           | $780          | low    | 6      |
 | aib.nexus          | premium   | —              | —             | low    | 3      |
-| akko.boo           | available | $10.55         | $10.55        | medium | 4      |
 
 ## What is in the data
 
@@ -68,7 +68,7 @@ Types and formats: [DATA_DICTIONARY.md](./DATA_DICTIONARY.md).
 
 ## Methodology
 
-- The files hold 1,000 rows of the ~8,130,000 names in the live list.
+- The files hold 1,000 rows of the ~8,100,000 names in the live list.
 - Every row is a one-word domain name.
 - Check a name before you act on it: a status or a price can change.
 - The live count marked with a tilde is estimated from a 2 percent page sample of the catalog and rounded to three significant digits; it moves between nights. The rows in the files are real rows.
